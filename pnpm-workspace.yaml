@@ -16,7 +16,7 @@ catalog:
   "@sentry/node": 10.27.0
   "@sentry/profiling-node": 10.27.0
   "@sentry/react-router": 10.27.0
-  "@tiptap/core": ^2.22.3
+  "@tiptap/core": ^2.27.3
   "@tiptap/html": ^2.22.3
   "@types/lodash-es": 4.17.12
   "@types/node": 22.12.0
